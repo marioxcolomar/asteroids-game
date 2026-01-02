@@ -50,7 +50,7 @@ def log_state():
             sprites_data = []
 
             for i, sprite in enumerate(value):
-                if i >= _SPRITE_SAMPLE_UNIT:
+                if i >= _SPRITE_SAMPLE_LIMIT:
                     break
 
                 sprite_info = {"type": sprite.__class__.__name__}
@@ -73,7 +73,7 @@ def log_state():
                 if hasattr(sprite, "rotation"):
                     sprite_info["rot"] = round(sprite.rotation, 2)
 
-                sprite_data.append(sprite_info)
+                sprites_data.append(sprite_info)
 
             game_state[key] = {"count": len(value), "sprites": sprites_data}
 
