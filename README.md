@@ -8,12 +8,10 @@ This project uses python 3.13 and [uv](https://docs.astral.sh/uv/getting-started
 ```
 uv init asteroids-game
 ```
-
 2. Specify the python version
 ```
 uv python pin 3.13
 ```
-
 3. Create and activate the virtual environment:
 ```
 uv venv
@@ -22,7 +20,7 @@ source .venv/bin/activate
 4. Add the pygame library
 ```
 uv add pygame==2.6.1
-
+```
 5. Ensure pygame is installed
 ```
 uv run -m pygame
